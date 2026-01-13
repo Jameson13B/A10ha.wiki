@@ -30,3 +30,7 @@ This will prompt you to:
 - Choose a project name
 - Select JavaScript or TypeScript
 - Choose a package manager (npm or yarn)
+
+<hr />
+
+> Next Step: [Adding Tools](https://github.com/Jameson13B/A10ha/wiki/Adding-Tools)
