@@ -1,4 +1,8 @@
-# Installation
+# A10ha CLI
+
+A CLI tool by [Atomic10 Studio](https://atomic10.studio) to easily bootstrap and add popular tools to React projects
+
+## Installation
 
 Install globally via npm:
 
@@ -12,9 +16,9 @@ Or with yarn:
 yarn global add a10ha
 ```
 
-# Usage
+## Usage
 
-## Initialize a New React Project
+### Initialize a New React Project
 
 Create a new React project with Vite:
 
